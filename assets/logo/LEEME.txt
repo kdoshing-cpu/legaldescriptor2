@@ -1,0 +1,20 @@
+CÓMO CARGAR EL LOGO DE LEGALFAM
+================================
+
+1. Copia tu archivo de logo dentro de esta carpeta:
+   Legalfam-Descriptores\assets\logo\
+
+2. Renómbralo EXACTAMENTE como:  logo.png
+   (formato recomendado: PNG con fondo transparente)
+
+3. Abre index.html en el navegador y el logo aparecerá
+   automáticamente en la esquina superior izquierda,
+   reemplazando el cuadro dorado "LF".
+
+NOTAS
+-----
+- Si tu logo es .jpg o .svg, avísame y ajusto el código
+  (o cámbiale el nombre a logo.png si es PNG).
+- Tamaño ideal: cuadrado (ej. 200x200 px o mayor).
+- Si no hay archivo logo.png, la app muestra el cuadro "LF"
+  por defecto, así que nunca se rompe.
